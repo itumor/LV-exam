@@ -1,23 +1,8 @@
 name: Region health (multi-region warm standby)
 
-# T-028 — scheduled cross-region health probe.
-#
-# GETs /healthz from both the lhr (primary) and fra (warm-standby) Fly
-# machines every 5 minutes. On non-200, missing payload, or a missing
-# region field, posts an alert to Slack via the SLACK_WEBHOOK_URL repo
-# secret. Also triggerable manually for ad-hoc checks.
-#
-# The endpoints are addressed by Fly's per-region URL shape
-# (<region>.<app>.fly.dev), which routes the request to a machine in
-# that region without going through the anycast LB. This is how we
-# verify routing — the response body's region field must match the
-# region in the URL.
-
+# Retain manual diagnostics. Scheduled probes are suspended until the
+# active deployment and its regional health endpoints are verified.
 on:
-  schedule:
-    # Every 5 minutes. Cron does not guarantee exactly-5-min cadence;
-    # GitHub may delay during high-load windows.
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
