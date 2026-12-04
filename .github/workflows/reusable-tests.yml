@@ -21,7 +21,7 @@ env:
 jobs:
   tests:
     name: Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       E2E_GREP: ${{ inputs.e2e_grep }}
     steps:
