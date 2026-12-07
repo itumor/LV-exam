@@ -1,0 +1,24 @@
+{
+  "collector": "backup_drills",
+  "control_refs": [
+    "A1.3",
+    "CC7.5",
+    "PI1.5"
+  ],
+  "generated_at": "2026-12-07T14:33:50.513181+00:00",
+  "window_days": 90,
+  "drill_total": 5,
+  "drill_success": 0,
+  "drill_failure": 5,
+  "drill_success_rate": 0.0,
+  "last_failure": {
+    "sha": "61b18686feadc14c0d92f83fdccfb48a75993c33",
+    "url": "https://github.com/itumor/LV-exam/actions/runs/47819505177",
+    "createdAt": "2026-12-07T12:23:02Z"
+  },
+  "procedure_last_review": "2026-05-23",
+  "r2_object_count": null,
+  "r2_latest_object_age_hours": null,
+  "r2_stale_snapshot": null,
+  "r2_lister_present": false
+}
