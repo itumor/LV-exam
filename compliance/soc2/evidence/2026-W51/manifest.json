@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-14T20:18:49.439716+00:00",
+  "iso_week": "2026-W51",
+  "collectors": {
+    "ci_runs": {
+      "status": "ok",
+      "error": null,
+      "path": "compliance/soc2/evidence/2026-W51/ci_runs.json"
+    },
+    "backup_drills": {
+      "status": "ok",
+      "error": null,
+      "path": "compliance/soc2/evidence/2026-W51/backup_drills.json"
+    },
+    "access_audit": {
+      "status": "ok",
+      "error": null,
+      "path": "compliance/soc2/evidence/2026-W51/access_audit.json"
+    }
+  },
+  "ok_count": 3,
+  "error_count": 0
+}

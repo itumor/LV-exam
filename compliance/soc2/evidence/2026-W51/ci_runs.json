@@ -1,0 +1,47 @@
+{
+  "collector": "ci_runs",
+  "control_refs": [
+    "CC4.1",
+    "CC7.1",
+    "CC8.1"
+  ],
+  "generated_at": "2026-12-14T20:18:49.439716+00:00",
+  "window_days": 7,
+  "since": "2026-12-07T20:18:49Z",
+  "repo": "itumor/LV-exam",
+  "branches": [
+    "develop",
+    "main"
+  ],
+  "total_runs": 2,
+  "workflows": {
+    "Backup restore drill": {
+      "total": 1,
+      "success": 0,
+      "failure": 1,
+      "cancelled": 0,
+      "other": 0,
+      "last_failure": {
+        "sha": "61b18686feadc14c0d92f83fdccfb48a75993c33",
+        "url": "https://github.com/itumor/LV-exam/actions/runs/49357203065",
+        "createdAt": "2026-12-14T18:12:08Z"
+      }
+    },
+    "SOC 2 evidence collection": {
+      "total": 1,
+      "success": 0,
+      "failure": 0,
+      "cancelled": 0,
+      "other": 1,
+      "last_failure": null
+    }
+  },
+  "required_workflows_seen": [
+    "Backup restore drill"
+  ],
+  "required_workflows_missing": [
+    "CI \u2014 PR",
+    "CI \u2014 develop",
+    "CI \u2014 release"
+  ]
+}
